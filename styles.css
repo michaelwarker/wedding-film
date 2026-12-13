@@ -1199,7 +1199,7 @@ section{ padding: 4.5rem 6vw; max-width: var(--container); margin: 0 auto; }
 
 .party-split{
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
+  grid-template-columns: 0.95fr 1.05fr;
   gap: 3.4rem;
   align-items: center;
 }
@@ -1208,5 +1208,16 @@ section{ padding: 4.5rem 6vw; max-width: var(--container); margin: 0 auto; }
     grid-template-columns: 1fr;
     gap: 2rem;
   }
+}
+.party-copy h2{
+  font-size: clamp(1.85rem, 3.1vw, 2.7rem);
+  line-height: 1.1;
+}
+.party-copy h2 u{
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 0.085em;
+  text-underline-offset: 0.12em;
+  text-decoration-skip-ink: none;
+  white-space: nowrap;
 }
 .party-copy .section-sub{ margin-bottom: 1.6rem; }
