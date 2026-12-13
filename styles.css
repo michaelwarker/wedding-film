@@ -1179,6 +1179,25 @@ section{ padding: 4.5rem 6vw; max-width: var(--container); margin: 0 auto; }
 .work-note{ margin: 2.2rem 0 0; }
 .work-note .section-sub{ margin-bottom: 0; }
 
+.work-cta{
+  text-align: center;
+  margin-top: 2.6rem;
+}
+.work-cta h3{
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  margin-bottom: 1.1rem;
+}
+
+.pitch-investment .section-head--framed{ margin-bottom: 0; }
+.pitch-investment h2{
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin: 0.15em 0 0.5em;
+}
+.pitch-investment .section-sub{
+  max-width: 64ch;
+  margin: 0 auto 1.8rem;
+}
+
 .story-frame{ margin: 0; }
 .story-frame--wide .album-photo{ aspect-ratio: 16/9; }
 .story-frame--classic .album-photo{ aspect-ratio: 3/2; }
