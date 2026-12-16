@@ -985,7 +985,20 @@ section{ padding: 4.5rem 6vw; max-width: var(--container); margin: 0 auto; }
    ==================================================== */
 .contact{ background: var(--paper-raised); max-width: none; border-top: 1px solid var(--line); }
 .contact-inner{ max-width: var(--container); margin: 0 auto; }
-.contact h2{ margin-bottom: 0.6em; }
+.contact h2{
+  margin-bottom: 0.6em;
+  font-size: clamp(2rem, 4.2vw, 3.5rem);
+}
+@media (min-width: 720px){
+  .contact h2{ white-space: nowrap; }
+}
+.contact h2 u{
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 0.085em;
+  text-underline-offset: 0.12em;
+  text-decoration-skip-ink: none;
+  white-space: nowrap;
+}
 
 .package-recap{
   max-width: 700px; margin: 2rem 0 0;
