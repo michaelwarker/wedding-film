@@ -128,11 +128,20 @@ section{ padding: 4.5rem 6vw; max-width: var(--container); margin: 0 auto; }
   font-family: var(--font-body);
   font-style: italic;
   font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 66ch;
   color: var(--ink-soft);
   margin: -1.1rem 0 1.8rem;
 }
-.chapter-sub:has(+ .chapter-cta){ margin-bottom: 1.1rem; }
-.chapter-cta{ margin-bottom: 2.2rem; }
+.chapter-sub:has(+ .chapter-cta){ margin-bottom: 1.3rem; }
+.chapter-cta{ margin-bottom: 2.6rem; }
+.reel-showcase-title{
+  text-align: center;
+  font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+  font-style: italic;
+  letter-spacing: 0.03em;
+  margin: 0 0 0.85rem;
+}
 
 /* ====================================================
    REVIEWS / TESTIMONIALS
@@ -140,11 +149,12 @@ section{ padding: 4.5rem 6vw; max-width: var(--container); margin: 0 auto; }
 .reviews-header{
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
+  align-items: center;
   flex-wrap: wrap;
   gap: 1.2rem;
   margin-bottom: 2.2rem;
 }
+.reviews-header .chapter-title{ margin-bottom: 0; }
 .reviews-header .chapter-sub{ margin-bottom: 0; }
 
 .google-rating-pill{
@@ -1018,6 +1028,12 @@ section{ padding: 4.5rem 6vw; max-width: var(--container); margin: 0 auto; }
 .field textarea{ resize: vertical; }
 
 .contact-form .btn-primary{ align-self: flex-start; }
+.contact-actions{
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
 .form-status{ font-family: var(--font-body); font-style: italic; font-size: 0.9rem; color: var(--ink-soft); min-height: 1.2em; }
 
 /* ====================================================
@@ -1172,11 +1188,12 @@ section{ padding: 4.5rem 6vw; max-width: var(--container); margin: 0 auto; }
 }
 
 .work-showcase .story-grid{ margin-bottom: 1.8rem; }
+.work-video-block{ margin-top: 2.4rem; }
 .work-video-feature{
   max-width: 980px;
-  margin: 0 auto 1.8rem;
+  margin: 0 auto 2.2rem;
 }
-.work-note{ margin: 2.2rem 0 0; }
+.work-note{ margin: 2.2rem 0 0; text-align: center; }
 .work-note .section-sub{ margin-bottom: 0; }
 
 .work-cta{
