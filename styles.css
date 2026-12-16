@@ -129,9 +129,11 @@ section{ padding: 4.5rem 6vw; max-width: var(--container); margin: 0 auto; }
   font-style: italic;
   font-size: 1.2rem;
   line-height: 1.6;
-  max-width: 66ch;
   color: var(--ink-soft);
   margin: -1.1rem 0 1.8rem;
+}
+@media (min-width: 780px){
+  .chapter-sub-nowrap{ white-space: nowrap; }
 }
 .chapter-sub:has(+ .chapter-cta){ margin-bottom: 1.3rem; }
 .chapter-cta{ margin-bottom: 2.6rem; }
