@@ -1293,8 +1293,8 @@ section{ padding: 4.5rem 6vw; max-width: var(--container); margin: 0 auto; }
 }
 .process-stage{
   display: grid;
-  grid-template-columns: minmax(190px, 0.36fr) 1fr;
-  gap: 2.2rem;
+  grid-template-columns: minmax(250px, 0.42fr) 1fr;
+  gap: 2.4rem;
   padding: 2.2rem 0;
   border-bottom: 1px solid var(--line);
 }
@@ -1309,16 +1309,22 @@ section{ padding: 4.5rem 6vw; max-width: var(--container); margin: 0 auto; }
   }
 }
 .process-stage-num{
-  display: inline-block;
   font-family: var(--font-accent);
   font-style: italic;
-  font-size: 1.15rem;
-  color: var(--accent);
-  margin-bottom: 0.15rem;
+  font-weight: 500;
+  color: var(--ink-faint);
+  margin-right: 0.25em;
 }
 .process-stage-meta h3{
-  font-size: clamp(1.5rem, 2.4vw, 1.9rem);
+  font-size: clamp(1.45rem, 2.2vw, 1.85rem);
   margin: 0;
+  white-space: nowrap;
+}
+.process-stage-meta h3 u{
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 0.085em;
+  text-underline-offset: 0.14em;
+  text-decoration-skip-ink: none;
 }
 .process-stage-body{
   display: flex;
